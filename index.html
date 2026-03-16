@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>My Game Portal</title>
+
+<style>
+
+body{
+font-family:Arial;
+text-align:center;
+margin:0;
+height:100vh;
+
+/* Colorful animated background */
+
+background:linear-gradient(
+45deg,
+#ff6ec4,
+#7873f5,
+#42e695,
+#fddb92
+);
+
+background-size:400% 400%;
+animation:bgmove 10s infinite alternate;
+
+color:white;
+}
+
+@keyframes bgmove{
+
+0%{
+background-position:0% 50%;
+}
+
+100%{
+background-position:100% 50%;
+}
+
+}
+
+.game{
+background:rgba(0,0,0,0.6);
+padding:20px;
+margin:15px;
+border-radius:10px;
+cursor:pointer;
+}
+
+.game:hover{
+background:rgba(0,0,0,0.8);
+transform:scale(1.05);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>🎮 My Game Portal</h1>
+
+<div class="game" onclick="openGame('https://poki.com/en/g/subway-surfers')">
+🏃 Subway Surfers
+</div>
+
+<div class="game" onclick="openGame('https://poki.com/en/g/temple-run-2')">
+🏃 Temple Run
+</div>
+
+<div class="game" onclick="openGame('https://poki.com/en/g/ludo-hero')">
+🎲 Ludo
+</div>
+
+<div class="game" onclick="openGame('https://poki.com/en/g/stickman-climb')">
+👤 Stickman Game
+</div>
+
+<script>
+
+function openGame(link){
+
+window.open(link,"_blank")
+
+}
+
+</script>
+
+</body>
+</html>
